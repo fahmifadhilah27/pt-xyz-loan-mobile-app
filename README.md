@@ -29,7 +29,7 @@ Folder | Description
 2. 02-high-level-architecture/
    High-level architecture.
 3. 03-system-design/
-   Screen flow, ERD, data dictionary, database relationships.
+   Screen flow, ERD, Entity Summary, Detail Entity.
 4. 04-api-design/
    API catalogue, endpoint details, request/response, sequence diagrams. 
 5. 05-screen-design/
