@@ -31,7 +31,7 @@ Folder | Description
 3. 03-system-design/
    Screen flow, ERD, Entity Summary, Detail Entity.
 4. 04-api-design/
-   API catalogue, endpoint details, request/response, sequence diagrams. 
+   API Flow design. 
 5. 05-screen-design/
    Screen behavior, validation, error handling, and UI wireframes.
 
