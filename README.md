@@ -26,8 +26,8 @@ To keep the documentation organized, the project is divided into several folders
 Folder | Description
 1. 01-requirement-analysis/
    Business requirements, functional requirements, business rules, assumptions.
-2. 02-system-architecture/
-   High-level architecture, system components, integration, security.
+2. 02-high-level-architecture/
+   High-level architecture.
 3. 03-system-design/
    Screen flow, ERD, data dictionary, database relationships.
 4. 04-api-design/
@@ -40,7 +40,7 @@ The project will be carried out in several stages. Each stage will build on the 
 A. Requirement Analysis
    Understand the business needs, identify user requirements, and define the main business rules of the application.
 B. System Architecture
-   Define the overall system architecture, including the mobile application, backend services, database, and external integrations.
+   Define the overall system architecture, including the mobile application, Application services, database, and external integrations.
 C. System Design
    Prepare the application flow, identify the required data entities, and define their relationships through an ERD.
 D. API Design
