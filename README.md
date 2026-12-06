@@ -33,7 +33,7 @@ Folder | Description
 4. 04-api-design/
    API Flow design. 
 5. 05-screen-design/
-   Screen behavior, validation, error handling, and UI wireframes.
+   Screen behavior, validation, error handling.
 
 4. Project Approach
 The project will be carried out in several stages. Each stage will build on the previous one to ensure that the business requirements and technical design remain aligned.
